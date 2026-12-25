@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <title>Konstruct</title>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero__container container">
+        <a href="#" class="hero__logo logo" aria-label="Home">
+          <svg class="hero__logo-icon">
+            <use xlink:href="src/assets/icons/sprite.svg#logo"></use>
+          </svg>
+        </a>
+        <div class="hero__content">
+          <h1 class="hero__title">PARTNER WITH KONSTRUCT</h1>
+          <p class="hero__subtitle">
+            An award-winning construction management firm
+          </p>
+        </div>
+        <a href="#about" class="hero__scroll">SCROLL DOWN</a>
+      </div>
+    </section>
+
+    <header class="header">
+      <div class="header__container container">
+        <a href="#" class="header__logo logo" aria-label="Home">
+          <svg class="header__logo-icon">
+            <use xlink:href="src/assets/icons/sprite.svg#logo"></use>
+          </svg>
+        </a>
+
+        <nav class="header__nav nav" aria-label="Main nav" id="main-nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#" class="nav__link">HOME</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link nav__link--active">ABOUT</a>
+            </li>
+            <li class="nav__item">
+              <a href="#services" class="nav__link">SERVICES</a>
+            </li>
+            <li class="nav__item">
+              <a href="#work" class="nav__link">WORK</a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link">CONTACT</a>
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          class="header__burger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="about" id="about">
+        <div class="about__container container">
+          <h2 class="about__heading section-title section-title--center">
+            OUR STORY
+          </h2>
+          <div class="about__body">
+            <div class="about__content">
+              <h3 class="about__title">
+                Founded in 2011 by John Mathew Smith, <span>Konstruct</span> has
+                become the number one construction management firm
+              </h3>
+              <p class="about__text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat. Lorem ipsum dolor sit amet, consectetuer
+                adipiscing elit, sed diam nonummy nibh euismod tincidunt ut
+                laoreet dolore magna aliquam erat.
+              </p>
+            </div>
+
+            <div class="about__cards">
+              <article class="story-card story-card--plan">
+                <h4 class="story-card__title">WE<br />PLAN</h4>
+              </article>
+              <article class="story-card story-card--manage">
+                <h4 class="story-card__title">WE<br />MANAGE</h4>
+              </article>
+              <article class="story-card story-card--build">
+                <h4 class="story-card__title">WE<br />BUILD</h4>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" id="services">
+        <div class="services__container container">
+          <div class="services__top">
+            <h2 class="services__heading section-title">OUR CAPABILITIES</h2>
+            <p class="services__desc">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
+              nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam
+              erat.
+            </p>
+            <a href="#" class="services__btn btn">ALL SERVICES</a>
+          </div>
+
+          <div class="services__grid">
+            <article class="service-card">
+              <img
+                src="src/assets/images/service-1.webp"
+                alt=""
+                class="service-card__icon"
+                width="66"
+                height="75"
+              />
+              <h3 class="service-card__title">
+                PROJECT AND CONSTRUCTION MANAGEMENT
+              </h3>
+              <p class="service-card__text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="src/assets/images/service-2.webp"
+                alt=""
+                class="service-card__icon"
+                width="68"
+                height="75"
+              />
+              <h3 class="service-card__title">
+                STRUCTURE AUDIT AND MAINTENANCE
+              </h3>
+              <p class="service-card__text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat.
+              </p>
+            </article>
+
+            <article class="service-card">
+              <img
+                src="src/assets/images/service-3.webp"
+                alt=""
+                class="service-card__icon"
+                width="71"
+                height="75"
+              />
+              <h3 class="service-card__title">
+                FACTORY CONSTRUCTION AND MODELING
+              </h3>
+              <p class="service-card__text">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
+                diam nonummy nibh euismod tincidunt ut laoreet dolore magna
+                aliquam erat.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cta" id="work">
+        <div class="cta__container container">
+          <h2 class="cta__title">Want to build something amazing?</h2>
+          <a href="#contact" class="cta__btn btn">GET IN TOUCH</a>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="newsletter__container container">
+          <h2 class="newsletter__title">Newsletter Signup</h2>
+          <form class="newsletter__form" action="#">
+            <input
+              type="email"
+              class="newsletter__input"
+              placeholder="test@youremail.com"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="newsletter__btn btn">SIGNUP</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contact">
+      <div class="footer__top">
+        <div class="footer__container container">
+          <div class="footer__col footer__col--company">
+            <h3 class="footer__heading">COMPANY</h3>
+            <a href="#" class="footer__logo logo" aria-label="Home">
+              <svg class="footer__logo-icon">
+                <use xlink:href="src/assets/icons/sprite.svg#logo"></use>
+              </svg>
+            </a>
+            <p class="footer__desc">
+              Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
+              nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam
+              erat.
+            </p>
+          </div>
+
+          <div class="footer__col footer__col--links">
+            <h3 class="footer__heading">LINKS</h3>
+            <div class="footer__links-grid">
+              <ul class="footer__list">
+                <li><a href="#" class="footer__link">HOME</a></li>
+                <li><a href="#about" class="footer__link">ABOUT</a></li>
+                <li><a href="#services" class="footer__link">SERVICES</a></li>
+                <li><a href="#work" class="footer__link">PROJECTS</a></li>
+                <li><a href="#contact" class="footer__link">CONTACT US</a></li>
+              </ul>
+              <ul class="footer__list">
+                <li><a href="#" class="footer__link">FAQ</a></li>
+                <li><a href="#" class="footer__link">TERMS</a></li>
+                <li><a href="#" class="footer__link">CAREERS</a></li>
+              </ul>
+              <ul class="footer__list">
+                <li><a href="#" class="footer__link">BLOG</a></li>
+                <li><a href="#" class="footer__link">PARTNERS</a></li>
+                <li><a href="#" class="footer__link">NEWS</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__col footer__col--contacts">
+            <h3 class="footer__heading">CONTACT US</h3>
+            <address class="footer__address">
+              <p>
+                213 Baker Street<br />Oriel City Kounty<br />7000 KNW,<br />Kountry
+                Name
+              </p>
+              <a href="tel:+239942334022" class="footer__contact-link"
+                >+23 994 233 4022</a
+              >
+              <a href="mailto:info@konstruct.com" class="footer__contact-link"
+                >info@konstruct.com</a
+              >
+            </address>
+          </div>
+
+          <div class="footer__col footer__col--socials">
+            <ul class="socials">
+              <li>
+                <a href="#" class="socials__link" aria-label="Facebook">
+                  <svg>
+                    <use
+                      xlink:href="src/assets/icons/sprite.svg#facebook"
+                    ></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="socials__link" aria-label="Twitter">
+                  <svg>
+                    <use xlink:href="src/assets/icons/sprite.svg#twitter"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="socials__link" aria-label="Google">
+                  <svg>
+                    <use xlink:href="src/assets/icons/sprite.svg#google"></use>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container">
+          <p class="footer__copy">
+            © 2017 Konstruct Inc. Designed by Jane Kathryn Teo
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="src/js/main.js" type="module"></script>
+  </body>
+</html>

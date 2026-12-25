@@ -1,0 +1,88 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+@use "sass:color";
+
+.btn {
+  @include flex(row, center, center, $isInline: true);
+  min-width: to-rem(150);
+  height: to-rem(40);
+  padding: 0 to-rem(20);
+  background-color: $accent-color;
+  color: $white-color;
+  font-size: to-rem(13);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: background-color $transition-duration ease;
+
+  @include hover {
+    background-color: color.adjust($accent-color, $lightness: -8%);
+  }
+}
+
+.services {
+  width: 100%;
+  padding-bottom: to-rem(115);
+
+  &__top {
+    @include grid();
+    grid-template-columns: auto minmax(auto, to-rem(405)) auto;
+    align-items: center;
+    gap: to-rem(30);
+    margin-bottom: to-rem(76);
+
+    @include respond-to("tablet") {
+      grid-template-columns: 1fr;
+      justify-items: start;
+      gap: to-rem(20);
+      margin-bottom: to-rem(45);
+    }
+  }
+
+  &__heading {
+    margin-right: auto;
+  }
+
+  &__desc {
+    font-size: to-rem(11);
+    line-height: 1.73;
+    letter-spacing: 0.02em;
+  }
+
+  &__grid {
+    @include grid(3, 28);
+
+    @include respond-to("tablet") {
+      grid-template-columns: 1fr;
+      gap: to-rem(20);
+    }
+  }
+}
+
+.service-card {
+  padding: to-rem(38) to-rem(22);
+  border: 1px solid $border-color;
+  background-color: $white-color;
+
+  &__icon {
+    height: to-rem(75);
+    width: auto;
+    margin-bottom: to-rem(25);
+  }
+
+  &__title {
+    font-size: to-rem(16);
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.03em;
+    margin-bottom: to-rem(13);
+  }
+
+  &__text {
+    font-size: to-rem(13);
+    line-height: 1.77;
+    letter-spacing: 0.01em;
+  }
+}

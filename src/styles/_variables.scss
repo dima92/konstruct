@@ -1,0 +1,25 @@
+@use "helpers/functions" as *;
+
+// Сетка
+$container-width: 940;
+$container-padding-x: 15;
+
+// Анимации
+$transition-duration: 0.3s;
+$transition-base: all $transition-duration ease-in-out;
+
+// Шрифты
+$font-family: "Open Sans", sans-serif;
+$second-family: "Bebas Neue", sans-serif;
+
+// ==========================================================================
+// ЦВЕТОВАЯ ПАЛИТРА (UI-KIT) — ПРОЕКТ KONSTRUCT
+// ==========================================================================
+
+$white-color: #fff;
+$text-color: #48555b;
+$accent-color: #00a4e5;
+$dark-color: #171819;
+$grey-color: #979797;
+$light-grey-color: #d8d8d8;
+$border-color: #e6e6e6;

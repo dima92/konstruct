@@ -1,0 +1,61 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.newsletter {
+  width: 100%;
+  padding-block: to-rem(30);
+  background-color: $dark-color;
+  color: $white-color;
+
+  &__container {
+    @include flex(row, center, center, fluid(70, 20));
+
+    @include respond-to("tablet") {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  &__title {
+    font-size: to-rem(22);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  &__form {
+    display: flex;
+    align-items: stretch;
+
+    @include respond-to("mobile") {
+      width: 100%;
+      flex-direction: column;
+      gap: to-rem(10);
+    }
+  }
+
+  &__input {
+    width: to-rem(250);
+    height: to-rem(40);
+    padding: 0 to-rem(16);
+    border: 1px solid $grey-color;
+    border-right: none;
+    background-color: $white-color;
+    color: $text-color;
+    font-family: inherit;
+    font-size: to-rem(14);
+    outline: none;
+
+    &::placeholder {
+      color: $text-color;
+    }
+
+    &:focus {
+      border-color: $accent-color;
+    }
+
+    @include respond-to("mobile") {
+      width: 100%;
+      border-right: 1px solid $grey-color;
+    }
+  }
+}

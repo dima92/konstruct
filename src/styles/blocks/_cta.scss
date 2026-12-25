@@ -1,0 +1,26 @@
+@use "../helpers" as *;
+@use "../variables" as *;
+
+.cta {
+  width: 100%;
+  min-height: to-rem(498);
+  padding-top: to-rem(120);
+  padding-bottom: to-rem(40);
+  background: $dark-color url("/src/assets/images/cta-bg.webp") no-repeat center
+    bottom / cover;
+  text-align: center;
+
+  &__container {
+    @include flex(column, flex-start, center);
+  }
+
+  &__title {
+    max-width: to-rem(350);
+    font-size: to-rem(30);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    color: $text-color;
+    margin-bottom: to-rem(35);
+  }
+}
